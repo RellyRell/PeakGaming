@@ -2,7 +2,7 @@
 // Saves the game files on the device at install so it runs with no internet.
 // It sends nothing anywhere: no analytics, no tracking, no data collection.
 // To ship an update, change VERSION; the device swaps to the new files on next launch.
-const VERSION = 'dino-dig-v1';
+const VERSION = 'dino-dig-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
