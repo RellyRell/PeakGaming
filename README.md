@@ -26,7 +26,7 @@ Any free static host works the same way (Netlify, Cloudflare Pages). It must be 
 Open it once while online. After that it works in airplane mode.
 
 ## Updating the game later
-Upload the new files to the same repository, replacing the old ones. Each new version of this package already has a new `VERSION` in `sw.js` (this one is `dino-dig-v5`). Devices pick up the update the next time the app opens while online. If you change a file yourself, bump `VERSION` by hand.
+Upload the new files to the same repository, replacing the old ones. Each new version of this package already has a new `VERSION` in `sw.js` (this one is `dino-dig-v7`). Devices pick up the update the next time the app opens while online. If you change a file yourself, bump `VERSION` by hand.
 
 ## Good to know
 - The game saves progress on the device after every swipe. If it gets closed by accident, it reopens right where your child left off.

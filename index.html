@@ -386,11 +386,13 @@ const SP={
   <path d="M102 170 Q84 190 88 214" stroke="${c.d}" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="88" cy="218" rx="5" ry="8" fill="${c.k}"/>
   ${L(116,195,46,c.d,32)}${L(148,199,42,c.b,32)}${L(198,195,46,c.d,32)}${L(232,199,42,c.b,32)}
   <ellipse cx="185" cy="170" rx="90" ry="58" fill="${c.b}"/>
-  <circle cx="288" cy="138" r="46" fill="${c.b}"/>
+  <g class="a a-flap" style="transform-origin:95% 30%"><path d="M264 100 Q238 96 214 114 Q194 138 204 170 Q216 200 246 204 Q266 204 272 186Z" fill="${c.b}" stroke="${c.d}" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M260 109 Q238 106 222 120 Q207 142 215 166 Q225 189 248 192 Q262 190 266 178Z" fill="${c.p}"/>
+  <path d="M240 124 Q226 146 234 174" stroke="#d99aa3" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <circle cx="288" cy="138" r="46" fill="${c.b}"/><path d="M263.6 99 A46 46 0 0 0 261.6 175.7" stroke="${c.d}" stroke-width="2.5" fill="none" stroke-linecap="round"/>
   <path d="${o.spray?'M316 160 Q352 132 344 92 Q340 76 328 80':'M316 160 Q336 200 322 232 Q316 248 332 244'}" stroke="${c.b}" stroke-width="24" fill="none" stroke-linecap="round"/>
-  <g class="a a-flap" style="transform-origin:100% 40%"><ellipse cx="258" cy="140" rx="35" ry="46" fill="${c.d}"/><ellipse cx="256" cy="142" rx="24" ry="33" fill="${c.p}"/></g>
-  <path d="M304 176 q4 16 18 18" stroke="#fffaf0" stroke-width="7" fill="none" stroke-linecap="round"/>
-  ${E(300,126,7,o)}${smile('M296 168 q6 4 12 1',c.k,3)}`},
+  <path d="M312 168 Q322 180 336 168" stroke="#fffaf0" stroke-width="7" fill="none" stroke-linecap="round"/>
+  ${E(300,126,7,o)}${smile('M286 172 q6 5 13 2',c.k,3)}`},
  giraffe:{cx:180,gy:249,c:{b:'#f2c14e',p:'#b8742a',l:'#fbe3a1',h:'#8a5a2b',k:'#6b3e12'},f:(o,c)=>`
   <g class="a a-wag" style="transform-origin:50% 0%"><path d="M112 150 Q96 176 100 204" stroke="${c.b}" stroke-width="4" fill="none"/><ellipse cx="100" cy="208" rx="5" ry="9" fill="${c.h}"/></g>
   ${L(128,170,72,c.b,16)}${L(150,172,70,c.b,16)}${L(198,170,72,c.b,16)}${L(220,172,70,c.b,16)}
@@ -411,9 +413,9 @@ const SP={
   <clipPath id="${id}"><ellipse cx="182" cy="170" rx="72" ry="38"/><path d="M218 172 L248 96 L280 108 L252 180Z"/></clipPath>
   <g clip-path="url(#${id})" stroke="${c.s}" stroke-width="8" fill="none" stroke-linecap="round">${[118,140,162,184,206,226].map(x=>`<path d="M${x} 126 q-8 44 2 90"/>`).join('')}<path d="M236 152 l32 10 M242 136 l32 10 M250 120 l30 10"/></g>
   <path d="M226 160 Q242 128 252 98" stroke="${c.s}" stroke-width="11" fill="none" stroke-dasharray="6 3"/>
-  <g transform="rotate(35 282 120)"><ellipse cx="282" cy="120" rx="34" ry="18" fill="${c.b}"/><ellipse cx="308" cy="120" rx="13" ry="12" fill="#555"/><circle cx="314" cy="115" r="2.6" fill="#111"/><path d="M300 127 q8 5 16 0" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <g transform="rotate(35 282 120)"><ellipse cx="249" cy="103" rx="6" ry="14" fill="${c.b}" stroke="${c.s}" stroke-width="2" transform="rotate(-55 249 103)"/><ellipse cx="257" cy="100" rx="6" ry="14" fill="${c.b}" stroke="${c.s}" stroke-width="2" transform="rotate(-44 257 100)"/><ellipse cx="282" cy="120" rx="34" ry="18" fill="${c.b}"/><ellipse cx="308" cy="120" rx="13" ry="12" fill="#555"/><circle cx="314" cy="115" r="2.6" fill="#111"/><path d="M300 127 q8 5 16 0" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/></g>
   <path d="M266 104 l8 10 M276 100 l8 10" stroke="${c.s}" stroke-width="4" stroke-linecap="round"/>
-  <ellipse cx="262" cy="96" rx="6" ry="13" fill="${c.b}" stroke="${c.s}" stroke-width="2" transform="rotate(-20 262 96)"/>
+  
   ${E(282,114,6,o)}`}},
  monkey:{cx:200,gy:245,c:{b:'#8a5a35',l:'#f1c79a',f:'#f6d7b5',y:'#ffd84a',k:'#4a2a12'},f:(o,c)=>`
   <path d="M216 -300 Q232 -60 214 82" stroke="#4f8a3a" stroke-width="7" fill="none"/>
@@ -436,7 +438,7 @@ const SP={
   <ellipse cx="270" cy="136" rx="8" ry="11" fill="${c.d}"/><ellipse cx="312" cy="134" rx="8" ry="11" fill="${c.d}"/>
   <ellipse cx="292" cy="166" rx="44" ry="36" fill="${c.b}"/>
   <circle cx="280" cy="146" r="11" fill="${c.b}"/><circle cx="304" cy="145" r="11" fill="${c.b}"/>${E(280,145,6,o)}${E(304,144,6,o)}
-  ${o.yawn?`<ellipse cx="316" cy="212" rx="42" ry="17" fill="${c.b}"/><ellipse cx="316" cy="198" rx="34" ry="18" fill="#c2566e"/><ellipse cx="316" cy="207" rx="17" ry="7" fill="#e88a9c"/><path d="M290 210 l4-9 l4 9z M334 210 l4-9 l4 9z" fill="#fff"/>
+  ${o.yawn?`<path d="M262 180 Q262 214 300 218 Q344 222 358 204 Q352 192 330 190 L280 186Z" fill="${c.b}"/><ellipse cx="318" cy="196" rx="34" ry="16" fill="#c2566e"/><ellipse cx="318" cy="204" rx="17" ry="6" fill="#e88a9c"/><path d="M292 206 l4-9 l4 9z M336 206 l4-9 l4 9z" fill="#fff"/>
   <g class="a a-yawn" style="transform-origin:0% 100%"><ellipse cx="316" cy="180" rx="46" ry="22" fill="${c.b}"/><ellipse cx="318" cy="178" rx="36" ry="14" fill="${c.p}"/><g fill="${c.k}"><ellipse cx="306" cy="172" rx="3.5" ry="2.5"/><ellipse cx="330" cy="172" rx="3.5" ry="2.5"/></g><path d="M292 194 l4 9 l4-9z M332 194 l4 9 l4-9z" fill="#fff"/></g>`
   :`<ellipse cx="316" cy="194" rx="46" ry="28" fill="${c.b}"/><ellipse cx="318" cy="192" rx="36" ry="19" fill="${c.p}"/>
   <g fill="${c.k}"><ellipse cx="306" cy="184" rx="3.5" ry="2.5"/><ellipse cx="330" cy="184" rx="3.5" ry="2.5"/></g>
@@ -448,7 +450,7 @@ const SP={
   <path d="M150 138 Q138 180 150 222 M232 138 Q244 180 234 222" stroke="${c.d}" stroke-width="4" fill="none"/>
   <ellipse cx="262" cy="148" rx="7" ry="15" fill="${c.b}" stroke="${c.d}" stroke-width="2" transform="rotate(-15 262 148)"/>
   <path d="M248 150 Q300 138 334 180 Q344 212 312 216 Q270 218 252 200Z" fill="${c.b}"/>
-  <path d="M316 178 L338 126 L334 188Z" fill="${c.h}"/><path d="M298 168 L304 144 L312 170Z" fill="${c.h}"/>
+  <path d="M316 178 L338 126 L334 188Z" fill="${c.h}"/><path d="M292 154 L300 130 L310 159Z" fill="${c.h}"/>
   ${E(284,172,6,o)}${smile('M312 204 Q320 208 328 204',c.k,3)}`},
  panda:{cx:200,gy:254,c:{w:'#fafafa',k:'#222',g:'#6fae4a',gd:'#4f8a3a'},f:(o,c)=>`
   <rect x="252" y="70" width="12" height="150" rx="5" fill="${c.g}"/><path d="M252 110 h12 M252 150 h12 M252 190 h12" stroke="${c.gd}" stroke-width="3"/>
@@ -492,17 +494,24 @@ const SP={
   ${E(306,164,6,o)}${o.fish?fish(352,192,1,'#7ab8d9',12):smile('M326 192 q8 4 14 -2',c.k,3)}`},
  kangaroo:{cx:200,gy:253,c:{b:'#c98a4d',d:'#a96d35',l:'#efc898',k:'#4a2a12'},f:(o,c)=>{
   if(o.hop)return `
-  <path d="M150 176 Q96 150 28 118 L34 132 Q94 170 150 196Z" fill="${c.b}"/>
-  <path d="M150 204 Q120 222 90 230" stroke="#8f5a2a" stroke-width="14" fill="none" stroke-linecap="round"/><ellipse cx="70" cy="232" rx="26" ry="6" fill="#8f5a2a" transform="rotate(-12 70 232)"/>
-  <ellipse cx="168" cy="186" rx="40" ry="28" fill="${c.b}" transform="rotate(-20 168 186)"/>
-  <path d="M158 206 Q128 226 98 238" stroke="${c.d}" stroke-width="16" fill="none" stroke-linecap="round"/><ellipse cx="76" cy="240" rx="28" ry="7" fill="${c.d}" transform="rotate(-12 76 240)"/>
-  <ellipse cx="216" cy="150" rx="62" ry="32" fill="${c.b}" transform="rotate(-32 216 150)"/>
-  <ellipse cx="224" cy="160" rx="40" ry="15" fill="${c.l}" transform="rotate(-32 224 160)"/>
-  <path d="M252 140 Q268 150 264 166" stroke="${c.b}" stroke-width="8" fill="none" stroke-linecap="round"/>
-  <ellipse cx="262" cy="70" rx="7" ry="20" fill="${c.b}" transform="rotate(-40 262 70)"/><ellipse cx="262" cy="70" rx="3.5" ry="12" fill="${c.l}" transform="rotate(-40 262 70)"/>
-  <ellipse cx="274" cy="64" rx="7" ry="20" fill="${c.b}" transform="rotate(-28 274 64)"/>
-  <ellipse cx="282" cy="94" rx="27" ry="19" fill="${c.b}" transform="rotate(-12 282 94)"/><ellipse cx="304" cy="102" rx="16" ry="11" fill="${c.b}"/>
-  <ellipse cx="317" cy="98" rx="5" ry="4" fill="${c.k}"/>${E(288,88,6,o)}${smile('M304 110 q6 3 10 -1',c.k,2.5)}`;
+  <g fill="#8f5a2a" stroke="#8f5a2a" stroke-width="5" stroke-linejoin="round"><path d="M152 162 L194 174 L158 220 L138 212Z"/><path d="M138 212 L158 220 Q170 236 182 252 Q184 260 175 258 Q160 246 140 226Z"/></g>
+  <path d="M244 128 L256 156 L272 168" stroke="#8f5a2a" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="276" cy="170" rx="7" ry="5" fill="#8f5a2a"/>
+  <path d="M132 128 Q84 144 56 172 Q34 194 6 200 Q2 206 8 207 Q38 206 62 190 Q96 170 140 164Z" fill="${c.b}"/>
+  <path d="M138 162 Q96 170 64 188 Q40 202 12 205 Q42 200 62 186 Q94 166 134 158Z" fill="${c.l}"/>
+  <ellipse cx="185" cy="138" rx="76" ry="36" fill="${c.b}" transform="rotate(-10 185 138)"/>
+  <path d="M232 110 Q258 92 272 72 L298 88 Q280 116 256 140Z" fill="${c.b}"/>
+  <path d="M150 168 Q205 170 254 140 Q246 160 206 172 Q172 180 150 174Z" fill="${c.l}"/>
+  <g fill="${c.b}" stroke="${c.b}" stroke-width="5" stroke-linejoin="round"><path d="M136 158 L182 170 L146 218 L124 210Z"/><path d="M124 210 L146 218 Q158 234 170 250 Q172 258 163 256 Q148 244 126 224Z"/></g>
+  <ellipse cx="150" cy="150" rx="40" ry="32" fill="${c.b}" transform="rotate(25 150 150)"/>
+  <path d="M156 136 Q180 152 174 178" stroke="${c.d}" stroke-width="3" fill="none" opacity=".45"/>
+  <path d="M128 214 Q134 222 142 220 M160 252 l3 5 M165 250 l4 4" stroke="${c.d}" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M234 124 L246 154 L264 166" stroke="${c.b}" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="268" cy="168" rx="8" ry="6" fill="${c.b}"/><path d="M270 172 l2 4 M265 173 l0 4" stroke="${c.d}" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="280" cy="48" rx="8" ry="21" fill="${c.b}" transform="rotate(-18 280 48)"/><ellipse cx="280" cy="49" rx="4" ry="13" fill="#f2b6a8" transform="rotate(-18 280 49)"/>
+  <ellipse cx="295" cy="44" rx="8" ry="21" fill="${c.b}" transform="rotate(4 295 44)"/><ellipse cx="295" cy="45" rx="4" ry="13" fill="#f2b6a8" transform="rotate(4 295 45)"/>
+  <ellipse cx="292" cy="78" rx="26" ry="20" fill="${c.b}" transform="rotate(10 292 78)"/><ellipse cx="314" cy="88" rx="15" ry="11" fill="${c.b}"/>
+  <ellipse cx="316" cy="94" rx="12" ry="6" fill="${c.l}"/>
+  <ellipse cx="326" cy="85" rx="5" ry="4" fill="${c.k}"/>${E(298,72,6,o)}${smile('M312 96 q7 4 12 -1',c.k,2.5)}`;
   const tail=o.hop?`<path d="M168 196 Q100 184 30 170 L32 182 Q100 200 172 220Z" fill="${c.b}"/>`:`<path d="M160 204 Q100 236 34 246 L42 254 Q110 248 172 238Z" fill="${c.b}"/>`;
   const legs=o.hop?`<path d="M196 224 Q172 238 146 248" stroke="#8f5a2a" stroke-width="15" fill="none" stroke-linecap="round"/><ellipse cx="128" cy="252" rx="28" ry="7" fill="#8f5a2a" transform="rotate(10 128 252)"/><path d="M204 226 Q180 244 154 254" stroke="${c.d}" stroke-width="16" fill="none" stroke-linecap="round"/><ellipse cx="134" cy="259" rx="30" ry="7" fill="${c.d}" transform="rotate(10 134 259)"/>`
    :`<ellipse cx="214" cy="248" rx="30" ry="7" fill="#8f5a2a"/><path d="M196 228 Q212 240 232 245" stroke="${c.d}" stroke-width="16" fill="none" stroke-linecap="round"/><ellipse cx="244" cy="247" rx="34" ry="8" fill="${c.d}"/><path d="M270 247 l8 2" stroke="${c.k}" stroke-width="3" stroke-linecap="round"/>`;
@@ -556,11 +565,11 @@ const SP={
   ${E(190,104,5,o)}${E(210,104,5,o)}<g fill="${c.k}"><ellipse cx="195" cy="117" rx="3" ry="2.5"/><ellipse cx="205" cy="117" rx="3" ry="2.5"/></g>${smile('M190 126 Q200 132 210 126',c.k,3)}`},
  camel:{cx:190,gy:249,c:{b:'#d6a75c',d:'#b98a44',l:'#e9c88a',k:'#5a3a12'},f:(o,c)=>`
   <path d="M118 162 Q106 180 110 200" stroke="${c.d}" stroke-width="5" fill="none" stroke-linecap="round"/>
-  ${L(128,186,56,c.d,16)}${L(150,188,54,c.b,16)}${L(220,186,56,c.d,16)}${L(242,188,54,c.b,16)}
+  ${L(128,186,56,c.d,16)}${L(150,188,54,c.b,16)}${L(204,186,56,c.d,16)}${L(226,188,54,c.b,16)}
   <path d="M136 156 Q156 100 182 150Z M184 150 Q212 96 240 156Z" fill="${c.b}"/>
   <ellipse cx="190" cy="170" rx="76" ry="30" fill="${c.b}"/><ellipse cx="192" cy="184" rx="50" ry="12" fill="${c.l}"/>
   <path d="M252 168 Q290 160 290 116" stroke="${c.b}" stroke-width="24" fill="none" stroke-linecap="round"/>
-  <ellipse cx="290" cy="106" rx="8" ry="5" fill="${c.d}" transform="rotate(-30 290 106)"/>
+  <ellipse cx="288" cy="96" rx="5" ry="9" fill="${c.d}" transform="rotate(-25 288 96)"/><ellipse cx="296" cy="94" rx="5" ry="9" fill="${c.b}" transform="rotate(-5 296 94)"/><ellipse cx="296" cy="95" rx="2.2" ry="5" fill="#a87a3a" transform="rotate(-5 296 95)"/>
   <ellipse cx="304" cy="110" rx="27" ry="15" fill="${c.b}" transform="rotate(12 304 110)"/>
   <circle cx="326" cy="114" r="2.4" fill="${c.k}"/>${E(304,104,5,o)}${smile('M314 122 Q322 126 330 121',c.k,2.5)}`},
  sloth:{cx:200,gy:245,c:{b:'#a58b6e',d:'#8a7258',f:'#ecdcc4',k:'#3a2a1a'},f:(o,c)=>`
@@ -589,9 +598,9 @@ const SP={
   <g class="a a-nod" style="transform-origin:30% 100%"><circle cx="215" cy="112" r="27" fill="${c.r}"/><ellipse cx="228" cy="114" rx="12" ry="14" fill="#fff"/>
   <path d="M234 102 Q262 106 252 134 Q246 120 236 122Z" fill="${c.k}"/><path d="M236 118 Q244 120 246 130 Q238 128 236 124Z" fill="#555"/>${E(226,108,5,o)}</g>`},
  sealion:{cx:200,gy:236,c:{b:'#6b5546',d:'#56443a',l:'#8a7262',k:'#222'},f:(o,c)=>`
-  <ellipse cx="140" cy="230" rx="26" ry="9" fill="${c.d}" transform="rotate(-10 140 230)"/><ellipse cx="160" cy="236" rx="22" ry="8" fill="${c.d}"/>
-  <path d="M150 230 Q150 150 210 126 Q236 120 240 140 Q236 200 214 232Z" fill="${c.b}"/>
-  <path d="M176 224 Q180 180 214 150 Q226 190 210 226Z" fill="${c.l}" opacity=".6"/>
+  <ellipse cx="118" cy="232" rx="28" ry="9" fill="${c.d}" transform="rotate(-14 118 232)"/><ellipse cx="126" cy="241" rx="26" ry="8" fill="${c.d}" transform="rotate(-4 126 241)"/>
+  <path d="M138 236 Q132 162 204 124 Q236 114 244 140 Q244 196 226 226 Q210 244 176 244 Q144 244 138 236Z" fill="${c.b}"/>
+  <path d="M184 236 Q184 186 220 150 Q234 196 220 230 Q206 240 184 236Z" fill="${c.l}" opacity=".6"/>
   <ellipse cx="226" cy="214" rx="26" ry="9" fill="${c.d}" transform="rotate(30 226 214)"/>
   <ellipse cx="238" cy="116" rx="26" ry="20" fill="${c.b}" transform="rotate(-30 238 116)"/>
   <ellipse cx="258" cy="100" rx="13" ry="10" fill="${c.l}" transform="rotate(-30 258 100)"/><circle cx="264" cy="93" r="4.5" fill="${c.k}"/>
